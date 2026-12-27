@@ -54,7 +54,7 @@ def ensure_model_downloaded():
 
     if not hf_repo:
         # Last resort: hardcoded fallback
-        hf_repo = "smnafimniloy/banglallm-test"
+        hf_repo = "smnafimniloy/banglallm-500m"
 
     models_exist = False
     if os.path.exists(args.models_root):
